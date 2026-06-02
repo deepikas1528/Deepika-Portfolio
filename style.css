@@ -336,6 +336,8 @@ margin-top: 20px;
     border-radius: 10px;
     background: linear-gradient(to right,#c64a54c4,#5b5353);
 }
+
+
 /* .projects-box  img {
     width: 200%;
     height: 250px;
@@ -632,4 +634,67 @@ nav{
         flex-direction:column;
         gap:15px;
     }
+}
+
+#greeting{
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    margin-top:100px;
+    color:#ffd1d6;
+}
+
+/* Back To Top Button */
+
+#topBtn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    background: rgb(221, 119, 119);
+    color: black;
+    font-size: 20px;
+}
+
+#topBtn:hover {
+    background: #b54f5a;
+    color: white;
+}
+
+/* Active Nav Link */
+
+.navbar a.active {
+    color: #ffd1d6;
+    border-bottom: 2px solid #ffd1d6;
+}
+#quote{
+    margin-top:15px;
+    font-size:18px;
+    color:#ffd1d6;
+    font-style:italic;
+}
+#typing {
+    font-size: 60px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 10px rgba(255,255,255,0.3);
+}
+#greeting {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffd1d6;
+    margin-top: 10px;
+}
+.job-title{
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffd1d6;
+    margin-top: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }

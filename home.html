@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Portfolio Website</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js "defer></script>
 </head>
 <body>
     <style>
@@ -113,22 +113,22 @@
 
         <div class="tech-box">
             <img src="assets/html.jpeg" alt="HTML">
-            <p>HTML</p>
+           <p>HTML - <span class="skill-percent" data-target="90">0</span>%</p>
         </div>
 
         <div class="tech-box">
             <img src="assets/css.jpeg" alt="CSS">
-            <p>CSS</p>
+            <p>CSS - <span class="skill-percent" data-target="85">0</span>%</p>
         </div>
 
         <div class="tech-box">
             <img src="assets/javascript.jpeg" alt="JavaScript">
-            <p>JavaScript</p>
+            <p>JavaScript - <span class="skill-percent" data-target="80">0</span>%</p>
         </div>
 
         <div class="tech-box">
             <img src="assets/java.jpeg" alt="Java">
-            <p>Java</p>
+            <p>Java - <span class="skill-percent" data-target="75">0</span>%</p>
         </div>
 
         
@@ -140,7 +140,9 @@
 <section id="projects">
 
     <h1>Projects</h1>
-
+<p>Total Projects:
+<span id="projectCount"></span>
+</p>
     <!-- Project 1 -->
     <div class="projects-box">
         <div class="photo-section">
@@ -306,6 +308,7 @@
     </div>
 
 </section>
+<button id="topBtn">↑</button>
 
 <footer>
     <div class="footer-down">
