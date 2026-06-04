@@ -14,7 +14,11 @@
         }
     </style>
   <nav>
-    <h2 class="logo">Portfolio</h2>
+    <h2 class="logo">
+    <img src="assets/Icon.jpeg" alt="Logo" class="nav-logo">
+    Portfolio
+</h2>
+
 
     <div class="navbar">
         <a href="index.html">Home</a>
@@ -24,10 +28,11 @@
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
+        <a href="#project-recommender">Project Idea</a>
 
         <a href="#contact">Contact</a>
     </div>
-
+<button id="themeBtn">🌙</button>
     
 </nav>
 
@@ -278,12 +283,43 @@
 
     </div>
 
+    <section id="project-recommender">
+    <h1>Project Idea Recommender</h1>
+    <p class="section-text">
+        Select your skill and level to get a project idea.
+    </p>
+
+    <div class="form-box">
+        <label for="skillSelect">Choose a Skill:</label>
+        <select id="skillSelect">
+            <option value="">-- Select Skill --</option>
+            <option value="html">HTML/CSS</option>
+            <option value="javascript">JavaScript</option>
+            <option value="react">React</option>
+            <option value="backend">Backend</option>
+        </select>
+
+        <label for="levelSelect">Choose Your Level:</label>
+        <select id="levelSelect">
+            <option value="">-- Select Level --</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+        </select>
+
+        <button id="recommendBtn">Get Project Idea</button>
+
+        <p id="errorMessage"></p>
+        <div id="recommendResult"></div>
+    </div>
+</section>
 </section>
 <section id="contact">
 
     <h1>Contact Me</h1>
 
     <div class="contact-container">
+       
 
         <!-- Phone -->
         <div class="contact-box">
@@ -305,7 +341,20 @@
             </a>
         </div>
 
+         <form id="contactForm" class="contact-form">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" placeholder="Your Message"></textarea>
+
+    <button type="submit">Send Message</button>
+
+    <p id="formMessage"></p>
+</form>
+
     </div>
+
+
+
 
 </section>
 <button id="topBtn">↑</button>
