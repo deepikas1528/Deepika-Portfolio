@@ -738,7 +738,7 @@ keyframes glow{
     color:black;
 }
 
-\#project-recommender {
+\#project-generator {
     padding: 60px 10%;
     text-align: center;
 }
@@ -748,7 +748,7 @@ keyframes glow{
     margin-bottom: 25px;
 }
 
-.form-box {
+.form-idea {
     max-width: 550px;
     margin: 30px auto;
     padding: 30px;
@@ -757,7 +757,7 @@ keyframes glow{
     box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
 }
 
-.form-box label {
+.form-idea label {
     display: block;
     margin-top: 15px;
     margin-bottom: 8px;
@@ -765,7 +765,7 @@ keyframes glow{
     text-align: left;
 }
 
-.form-box select {
+.form-idea select {
     width: 100%;
     padding: 12px;
     border-radius: 8px;
@@ -773,7 +773,7 @@ keyframes glow{
     font-size: 16px;
 }
 
-#recommendBtn {
+#generatorBtn {
     margin-top: 25px;
     padding: 12px 25px;
     border: none;
@@ -784,7 +784,7 @@ keyframes glow{
     cursor: pointer;
 }
 
-#recommendBtn:hover {
+#generatorBtn:hover {
     transform: scale(1.05);
 }
 
@@ -794,7 +794,7 @@ keyframes glow{
     font-weight: bold;
 }
 
-#recommendResult {
+#generatorResult {
     margin-top: 20px;
     padding: 20px;
     border-radius: 12px;
@@ -808,7 +808,7 @@ body.light .form-box {
     color: rgba(92, 42, 42, 0.836);
 }
 
-body.light #recommendResult {
+body.light #generatorResult {
     background-color: white;
     color: #d97706;
 }
