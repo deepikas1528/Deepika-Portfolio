@@ -36,10 +36,10 @@ const quoteElement = document.getElementById("quote")
 
 if (quoteElement) {
     const quotes = [
-        "Keep learning every day.",
+        "Keep coding until your dreams compile.",
         "Code. Learn. Build.",
-        "Small progress is still progress.",
-        "Dream big and work hard.",
+        "Code with passion and purpose.",
+        "Coding is not just a skill, it's a superpower.",
         "Success comes from consistency."
     ];
 
