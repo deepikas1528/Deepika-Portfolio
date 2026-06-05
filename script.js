@@ -56,7 +56,7 @@ if (projectCount) {
 }
 
 // Back To Top Button
-const topBtn = document.getElementById("topBtn");
+const topBtn = document.getElementById("topBtn")
 
 if (topBtn) {
     window.addEventListener("scroll", () => {
